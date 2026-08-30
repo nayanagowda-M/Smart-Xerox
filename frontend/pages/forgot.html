@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forgot Password - Smart Xerox</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+
+        <h2 class="auth-heading">
+            Forgot Password
+        </h2>
+
+
+        <!-- =====================================================
+             STEP 1: USER DETAILS
+        ====================================================== -->
+
+        <div id="userDetailsSection">
+
+            <div class="step-title">
+                Step 1: Enter USN and Email
+            </div>
+
+
+            <!-- USN -->
+
+            <div class="input-group">
+
+                <label for="fusn">
+                    USN
+                </label>
+
+                <input
+                    type="text"
+                    id="fusn"
+                    placeholder="Enter your USN"
+                    autocomplete="username"
+                >
+
+            </div>
+
+
+            <!-- EMAIL -->
+
+            <div class="input-group">
+
+                <label for="femail">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="femail"
+                    placeholder="Enter your registered email"
+                    autocomplete="email"
+                >
+
+            </div>
+
+
+            <!-- STATUS MESSAGE -->
+
+            <div
+                id="forgotStatusMessage"
+                class="status-box"
+                style="display:none;"
+            >
+            </div>
+
+
+            <!-- TOAST -->
+
+            <div
+                id="toastMessage"
+                class="toast-message"
+                style="display:none;"
+            >
+            </div>
+
+
+            <!-- SEND OTP -->
+
+            <button
+                type="button"
+                id="sendOTPBtn"
+                class="button-primary"
+                onclick="sendOTP(event)"
+            >
+                Send OTP
+            </button>
+
+
+            <div class="section-note">
+
+                Click above to send a 4-digit OTP
+                to your registered email address.
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================================
+             STEP 2: OTP VERIFICATION
+        ====================================================== -->
+
+        <div
+            id="otpSection"
+            style="
+                display:none;
+                margin-top:60px;
+                padding-top:28px;
+                border-top:1px solid rgba(255,255,255,0.12);
+            "
+        >
+
+            <div class="step-title">
+                Step 2: Verify OTP
+            </div>
+
+
+            <!-- OTP STATUS -->
+
+            <div
+                id="otpStatusMessage"
+                class="status-box"
+                style="display:none;"
+            >
+            </div>
+
+
+            <p
+                style="
+                    color:#e8f1ff;
+                    margin-bottom:20px;
+                    font-size:0.98rem;
+                "
+            >
+                Enter the 4-digit OTP sent to your email address.
+            </p>
+
+
+            <!-- OTP INPUT -->
+
+            <div
+                class="input-group"
+                style="margin-bottom:22px;"
+            >
+
+                <label>
+                    Enter OTP
+                </label>
+
+
+                <div
+                    class="otp-inputs"
+                    style="
+                        justify-content:flex-start;
+                        gap:10px;
+                    "
+                >
+
+                    <input
+                        type="text"
+                        class="otp-input"
+                        id="otpDigit1"
+                        maxlength="1"
+                        inputmode="numeric"
+                        autocomplete="one-time-code"
+                    >
+
+                    <input
+                        type="text"
+                        class="otp-input"
+                        id="otpDigit2"
+                        maxlength="1"
+                        inputmode="numeric"
+                        autocomplete="one-time-code"
+                    >
+
+                    <input
+                        type="text"
+                        class="otp-input"
+                        id="otpDigit3"
+                        maxlength="1"
+                        inputmode="numeric"
+                        autocomplete="one-time-code"
+                    >
+
+                    <input
+                        type="text"
+                        class="otp-input"
+                        id="otpDigit4"
+                        maxlength="1"
+                        inputmode="numeric"
+                        autocomplete="one-time-code"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- VERIFY OTP -->
+
+            <button type="button" class="button-primary"  id="verifyOTPBtn" onclick="verifyOTP(event)">
+    Verify OTP
+</button>
+
+
+            <div class="section-note">
+
+                Enter the OTP above and click
+                <strong>Verify OTP</strong>
+                to continue.
+
+            </div>
+
+
+            <!-- RESEND OTP -->
+
+            <p
+                style="
+                    font-size:13px;
+                    margin-top:10px;
+                "
+            >
+
+                Didn't receive OTP?
+
+                <a
+                    href="#"
+                    onclick="resendOTP(); return false;"
+                >
+                    Resend OTP
+                </a>
+
+            </p>
+
+        </div>
+
+
+        <!-- =====================================================
+             STEP 3: RESET PASSWORD
+        ====================================================== -->
+
+        <div
+            id="passwordSection"
+            style="
+                display:none;
+                margin-top:60px;
+                padding-top:28px;
+                border-top:1px solid rgba(255,255,255,0.12);
+            "
+        >
+
+            <div class="step-title">
+                Step 3: Set New Password
+            </div>
+
+
+            <!-- PASSWORD STATUS -->
+
+            <div
+                id="passwordStatusMessage"
+                class="status-box"
+                style="display:none;"
+            >
+            </div>
+
+
+            <!-- NEW PASSWORD -->
+
+            <div class="input-group">
+
+                <label for="newpassword">
+                    Enter New Password
+                </label>
+
+                <input
+                    type="password"
+                    id="newpassword"
+                    placeholder="Enter new password"
+                    autocomplete="new-password"
+                >
+
+            </div>
+
+
+            <!-- CONFIRM PASSWORD -->
+
+            <div class="input-group">
+
+                <label for="confirmPassword">
+                    Confirm New Password
+                </label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm new password"
+                    autocomplete="new-password"
+                >
+
+            </div>
+
+
+            <!-- RESET PASSWORD -->
+
+            <button
+                type="button"
+                id="resetPasswordBtn"
+                class="button-primary"
+                onclick="resetPassword()"
+            >
+                Reset Password
+            </button>
+
+        </div>
+
+
+        <!-- =====================================================
+             BACK TO LOGIN
+        ====================================================== -->
+
+        <p
+            class="bottom-link"
+            style="
+                margin-top:25px;
+                text-align:center;
+            "
+        >
+
+            <a href="login.html">
+                Back to Login
+            </a>
+
+        </p>
+
+
+    </div>
+
+</div>
+
+
+<!-- ============================================================
+     APP.JS
+============================================================ -->
+
+<script src="../js/app.js"></script>
+
+
+</body>
+
+</html>

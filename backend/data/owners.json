@@ -1,0 +1,13 @@
+{
+  "owners": [
+    {
+      "name": "Nandan kumar",
+      "ownerId": "owner123",
+      "email": "nayanagowdam080@gmail.com",
+      "password": "ll@123",
+      "otpVerified": false,
+      "otp": "593352",
+      "otpExpiry": 1788013198997
+    }
+  ]
+}

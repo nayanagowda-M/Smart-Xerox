@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "name": "Test User",
+      "usn": "TEST123",
+      "email": "test@example.com",
+      "password": "123456",
+      "otp": 2298,
+      "otpExpiry": 1785319023210
+    },
+    {
+      "name": "Nayana M",
+      "usn": "4MH24CS105",
+      "email": "nayanagowdam080@gmail.com",
+      "password": "ve@123",
+      "otpVerified": false,
+      "otp": 5907,
+      "otpExpiry": 1788067082802
+    },
+    {
+      "name": "nithin",
+      "usn": "4MH24CS109",
+      "email": "nithin997211@gmail.com",
+      "password": "ni@1234",
+      "otp": 6901,
+      "otpExpiry": 1786206401936
+    }
+  ]
+}

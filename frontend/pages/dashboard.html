@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard - Smart Xerox</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<main class="student-dashboard">
+<header class="student-dashboard-header">
+<div>
+<p class="eyebrow">SMART XEROX</p>
+<h1>My Xerox Dashboard</h1>
+<p>Track your orders, tokens and messages from the Xerox shop.</p>
+</div>
+<div>
+<button type="button" onclick="location.href='upload.html'">+ New Xerox Order</button>
+<button type="button" onclick="location.href='queue.html'">View Queue</button>
+</div>
+</header>
+
+<section class="student-dashboard-grid">
+<article class="student-card"><span>Active Token</span><strong id="studentActiveToken">—</strong><small id="studentActiveStatus">No active order</small></article>
+<article class="student-card"><span>Total Today's Orders</span><strong id="studentOrderCount">0</strong><small>All your orders today</small></article>
+<article class="student-card"><span>People Before You</span><strong id="studentPeopleBefore">0</strong><small id="studentWaitText">—</small></article>
+<article class="student-card"><span>Messages</span><strong id="studentMessageCount">0</strong><small>From the Xerox shop</small></article>
+</section>
+
+<section class="student-card">
+<h2>My Orders Today</h2>
+<div class="table-scroll"><table><thead><tr><th>Token</th><th>Document</th><th>Cost</th><th>Status</th><th>Collection</th><th>Time</th><th>Action</th></tr></thead><tbody id="studentOrdersBody"></tbody></table></div>
+</section>
+
+<section class="student-card student-uncollected-card" id="studentUncollectedSection">
+<div class="section-heading-row">
+  <div>
+    <p class="eyebrow student-section-eyebrow">COLLECTION REMINDER</p>
+    <h2>Not Collected Xerox</h2>
+  </div>
+  <span id="studentUncollectedCount" class="collection-count-badge">0</span>
+</div>
+<div class="collection-policy-notice">
+  <strong>📌 Please collect your Xerox within 1–2 days.</strong>
+  <p>Uncollected documents may be subject to the shop's applicable policy or fine.</p>
+</div>
+<div id="studentUncollectedList" class="student-uncollected-list">
+  <div class="empty-message">No uncollected Xerox orders.</div>
+</div>
+</section>
+
+<section class="student-card">
+<div class="section-heading-row"><h2 class="section-title-with-badge">Messages <span id="studentUnreadBadge" class="unread-badge" hidden>0</span></h2><button type="button" class="message-read-btn" onclick="markStudentMessagesRead()">Mark as Read</button></div>
+<div id="studentMessages"><p>No messages yet.</p></div>
+<div class="message-composer">
+<label for="studentMessageText">Message the Xerox shop</label>
+<textarea id="studentMessageText" maxlength="1000" placeholder="Ask about your order, collection, pages, etc."></textarea>
+<button type="button" onclick="sendStudentMessage()">Send Message</button>
+</div>
+</section>
+
+<section class="student-card">
+<h2>Quick Information</h2>
+<ul>
+<li>Every confirmed order gets a new token; there is no one-order-per-student restriction.</li>
+<li>WAITING → PRINTING → COMPLETED is synchronized with the owner's dashboard.</li>
+<li>Completed orders remain visible until collected.</li>
+<li>The shop may send collection reminders to this dashboard and, when configured, to your registered email.</li>
+</ul>
+</section>
+</main>
+<script src="../js/queueStore.js"></script>
+<script src="../js/studentDashboard.js"></script>
+</body>
+</html>

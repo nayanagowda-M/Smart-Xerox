@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Owner Dashboard - Smart Xerox</title>
+<link rel="stylesheet" href="../css/owner.css">
+</head>
+<body class="owner-dashboard-page">
+<main class="owner-dashboard">
+    <header class="owner-dashboard-header">
+        <div>
+            <p class="eyebrow">SMART XEROX</p>
+            <h1>Owner Dashboard</h1>
+            <p>Manage today's Xerox queue, printing and collection.</p>
+        </div>
+        <button type="button" class="owner-secondary-btn" onclick="window.location.href='login.html'">Logout</button>
+    </header>
+
+    <section class="owner-stats" aria-label="Today's summary">
+        <div><span>Total Orders</span><strong id="totalOrders">0</strong></div>
+        <div><span>Waiting</span><strong id="waitingOrders">0</strong></div>
+        <div><span>Printing</span><strong id="printingOrders">0</strong></div>
+        <div><span>Completed</span><strong id="completedOrders">0</strong></div>
+        <div><span>Cancelled</span><strong id="cancelledOrders">0</strong></div>
+    </section>
+
+    <nav class="owner-tabs" aria-label="Dashboard sections" role="tablist">
+        <button type="button" data-owner-tab="overview" class="active">Overview</button>
+        <button type="button" data-owner-tab="queue">Printing Queue</button>
+        <button type="button" data-owner-tab="orders">Today's Orders</button>
+        <button type="button" data-owner-tab="details">Order Details</button>
+        <button type="button" data-owner-tab="collection">Collection</button>
+        <button type="button" data-owner-tab="notifications" class="notification-tab-btn">Notifications <span id="ownerUnreadBadge" class="unread-badge" hidden>0</span></button>
+        <button type="button" data-owner-tab="printer">Printer Settings</button>
+        <button type="button" data-owner-tab="about">About</button>
+    </nav>
+
+    <section id="owner-panel-overview" class="owner-tab-panel active">
+        <div class="owner-panel-grid">
+            <article class="owner-card">
+                <h2>Current Printing</h2>
+                <div id="currentOrder">No order is currently being printed.</div>
+            </article>
+            <article class="owner-card">
+                <h2>Queue Snapshot</h2>
+                <div id="ownerOverviewQueueList"><p>No orders in today's queue.</p></div>
+            </article>
+        </div>
+    </section>
+
+    <section id="owner-panel-queue" class="owner-tab-panel">
+        <div class="owner-card">
+            <h2>Printing Queue</h2>
+            <p class="panel-note">Orders are displayed in token order. Only one order can print at a time.</p>
+            <div id="ownerQueueList"></div>
+        </div>
+    </section>
+
+    <section id="owner-panel-orders" class="owner-tab-panel">
+        <div class="owner-card table-card">
+            <h2>Today's Orders</h2>
+            <div class="table-scroll">
+                <table>
+                    <thead><tr><th>Token</th><th>Student</th><th>USN</th><th>Email</th><th>Time</th><th>Cost</th><th>Status</th><th></th></tr></thead>
+                    <tbody id="todayOrdersBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="owner-panel-details" class="owner-tab-panel">
+        <div class="owner-card">
+            <h2>Order Details</h2>
+            <div id="orderDetails"><p>Select an order from the queue or Today's Orders.</p></div>
+        </div>
+    </section>
+
+    <section id="owner-panel-collection" class="owner-tab-panel">
+        <div class="owner-card">
+            <h2>Completed – Awaiting Collection</h2>
+            <div id="uncollectedList"><p>No completed orders are awaiting collection.</p></div>
+        </div>
+    </section>
+
+    <section id="owner-panel-notifications" class="owner-tab-panel">
+        <div class="owner-card">
+            <h2>Student Messages</h2>
+            <p class="panel-note">Students can message the shop from their dashboard. You can reply to a selected student's USN.</p>
+            <div id="ownerMessagesList" class="messages-list"><p>No messages yet.</p></div>
+            <div class="message-composer message-composer-owner">
+                <label for="ownerReplyUsn">Student USN</label>
+                <input id="ownerReplyUsn" placeholder="Enter student USN">
+                <label for="ownerReplyText">Message</label>
+                <textarea id="ownerReplyText" maxlength="1000" placeholder="Example: Your Xerox is ready. Please collect it soon."></textarea>
+                <button type="button" onclick="sendOwnerMessage()">Send Message</button>
+            </div>
+            <p class="panel-note">Reminder emails still require the backend email service configuration.</p>
+        </div>
+    </section>
+
+    <section id="owner-panel-printer" class="owner-tab-panel">
+        <div class="owner-card printer-settings-card">
+            <div class="section-heading-row">
+                <div>
+                    <p class="eyebrow">HARDWARE</p>
+                    <h2>Printer Settings</h2>
+                </div>
+                <span class="settings-status-dot">Browser Print</span>
+            </div>
+            <div class="printer-info-grid">
+                <div class="printer-info"><strong>Printer connection</strong><span>Use your computer's installed printer.</span></div>
+                <div class="printer-info"><strong>Paper</strong><span>A4 and other sizes are available in the browser print dialog.</span></div>
+                <div class="printer-info"><strong>Orientation</strong><span>Portrait / Landscape are selected when printing.</span></div>
+                <div class="printer-info"><strong>Colour</strong><span>The student's saved B/W, Color or Mixed settings remain part of the order.</span></div>
+            </div>
+            <div class="printer-actions">
+                <button type="button" class="owner-primary-btn" onclick="testBrowserPrinter()">Test Print Options</button>
+                <p class="panel-note">A normal web browser cannot silently connect to a USB printer. The Print button opens the saved PDF so the operating system/browser printer dialog can be used. No second page-range selection is requested from the owner.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="owner-panel-about" class="owner-tab-panel">
+        <div class="owner-card">
+            <h2>About / Instructions</h2>
+            <ul class="policy-list">
+                <li>Students upload documents and receive tokens automatically.</li>
+                <li>Process orders in token order whenever possible.</li>
+                <li>Printing status is synchronized between owner and student views.</li>
+                <li>Completed orders remain in today's records until they are collected.</li>
+                <li>Students should collect completed Xerox orders promptly.</li>
+                <li>Uncollected orders may be subject to the shop's applicable policy.</li>
+            </ul>
+        </div>
+    </section>
+</main>
+<script src="../js/queueStore.js"></script>
+<script src="../js/owner.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Create Owner Account - Smart Xerox</title>
+
+    <link rel="stylesheet" href="../css/owner.css">
+
+</head>
+
+<body>
+
+<div class="owner-auth-container">
+
+    <div class="owner-auth-card">
+
+        <div class="owner-logo">
+            📄
+        </div>
+
+        <h1>Smart Xerox</h1>
+
+        <h2>Create Owner Account</h2>
+
+        <p class="auth-subtitle">
+            Create your Owner ID and password
+        </p>
+
+
+        <div id="ownerMessage"
+             class="owner-message">
+        </div>
+
+
+        <!-- OWNER NAME -->
+
+        <div class="owner-input-group">
+
+            <label for="ownerName">
+                Owner Name
+            </label>
+
+            <input
+                type="text"
+                id="ownerName"
+                placeholder="Enter your name"
+            >
+
+        </div>
+
+
+        <!-- OWNER ID -->
+
+        <div class="owner-input-group">
+
+            <label for="ownerId">
+                Create Owner ID
+            </label>
+
+            <input
+                type="text"
+                id="ownerId"
+                placeholder="Create your Owner ID"
+            >
+
+        </div>
+
+
+        <!-- EMAIL -->
+
+        <div class="owner-input-group">
+
+            <label for="ownerEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="ownerEmail"
+                placeholder="Enter your email"
+            >
+
+        </div>
+
+
+        <!-- PASSWORD -->
+
+        <div class="owner-input-group">
+
+            <label for="ownerPassword">
+                Create Password
+            </label>
+
+            <input
+                type="password"
+                id="ownerPassword"
+                placeholder="Create your password"
+            >
+
+        </div>
+
+
+        <!-- CONFIRM PASSWORD -->
+
+        <div class="owner-input-group">
+
+            <label for="confirmOwnerPassword">
+                Confirm Password
+            </label>
+
+            <input
+                type="password"
+                id="confirmOwnerPassword"
+                placeholder="Confirm your password"
+            >
+
+        </div>
+
+
+        <!-- REGISTER -->
+
+        <button
+            type="button"
+            id="ownerRegisterBtn"
+            class="owner-primary-btn"
+            onclick="ownerRegister()"
+        >
+            Create Owner Account
+        </button>
+
+
+        <p class="bottom-link">
+
+            Already have an Owner account?
+
+            <a href="login.html">
+                Login Here
+            </a>
+
+        </p>
+
+
+        <p class="student-login-link">
+
+            <a href="../pages/login.html">
+                ← Back to Student Login
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="../js/owner.js"></script>
+
+</body>
+
+</html>

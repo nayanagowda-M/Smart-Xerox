@@ -1,0 +1,1067 @@
+/* =========================================================
+   SMART XEROX - OWNER VERSION
+   OWNER CSS
+   ========================================================= */
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.owner-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.owner-auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================================================
+   BODY
+   ========================================================= */
+
+body {
+
+    min-height: 100vh;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #172554,
+            #1e3a8a,
+            #2563eb
+        );
+
+    color: white;
+
+}
+
+
+/* =========================================================
+   OWNER FORGOT PAGE
+   ========================================================= */
+
+.owner-forgot-page {
+
+    min-height: 100vh;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 30px 15px;
+
+}
+
+
+/* =========================================================
+   OWNER FORGOT CARD
+   ========================================================= */
+
+.owner-forgot-card {
+
+    width: 100%;
+
+    max-width: 720px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.06
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.20
+        );
+
+    border-radius: 22px;
+
+    padding: 35px 30px;
+
+    box-shadow:
+        0 25px 60px
+        rgba(
+            0,
+            0,
+            0,
+            0.30
+        );
+
+    backdrop-filter:
+        blur(12px);
+
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.owner-logo {
+
+    text-align: center;
+
+    font-size: 42px;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* =========================================================
+   MAIN HEADING
+   ========================================================= */
+
+.owner-forgot-card h1 {
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+}
+
+
+.owner-forgot-card h2 {
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* =========================================================
+   SUBTITLE
+   ========================================================= */
+
+.auth-subtitle {
+
+    text-align: center;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.78
+        );
+
+    font-size: 14px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =========================================================
+   STEP SECTION
+   ========================================================= */
+
+.owner-step-section {
+
+    width: 100%;
+
+    padding: 22px;
+
+    margin-top: 18px;
+
+    border-radius: 15px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.055
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.15
+        );
+
+}
+
+
+/* =========================================================
+   STEP TITLE
+   ========================================================= */
+
+.step-title {
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin-bottom: 18px;
+
+}
+
+
+/* =========================================================
+   STEP DESCRIPTION
+   ========================================================= */
+
+.step-description,
+.step-note {
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.80
+        );
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    margin-top: 12px;
+
+}
+
+
+/* =========================================================
+   INPUT GROUP
+   ========================================================= */
+
+.owner-input-group {
+
+    width: 100%;
+
+    margin-top: 17px;
+
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.owner-input-group label {
+
+    display: block;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.90
+        );
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+
+}
+
+
+/* =========================================================
+   INPUT
+   ========================================================= */
+
+.owner-input-group input {
+
+    width: 100%;
+
+    height: 46px;
+
+    padding:
+        0 15px;
+
+    border-radius: 12px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.25
+        );
+
+    outline: none;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.08
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    transition:
+        0.2s ease;
+
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+   ========================================================= */
+
+.owner-input-group input::placeholder {
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            0.55
+        );
+
+}
+
+
+/* =========================================================
+   INPUT FOCUS
+   ========================================================= */
+
+.owner-input-group input:focus {
+
+    border-color:
+        #7c83ff;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.12
+        );
+
+    box-shadow:
+        0 0 0 3px
+        rgba(
+            124,
+            131,
+            255,
+            0.15
+        );
+
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.owner-primary-btn {
+
+    width: 100%;
+
+    height: 45px;
+
+    margin-top: 22px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #777cff,
+            #5065ff
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        0.2s ease;
+
+}
+
+
+/* =========================================================
+   BUTTON HOVER
+   ========================================================= */
+
+.owner-primary-btn:hover {
+
+    transform:
+        translateY(-1px);
+
+    box-shadow:
+        0 7px 20px
+        rgba(
+            80,
+            101,
+            255,
+            0.30
+        );
+
+}
+
+
+/* =========================================================
+   BUTTON DISABLED
+   ========================================================= */
+
+.owner-primary-btn:disabled {
+
+    opacity: 0.60;
+
+    cursor:
+        not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+
+}
+
+
+/* =========================================================
+   OTP CONTAINER
+   ========================================================= */
+
+.owner-otp-container {
+
+    display: flex;
+
+    justify-content: flex-start;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 10px;
+
+}
+
+
+/* =========================================================
+   OTP BOX
+   ========================================================= */
+
+.owner-otp-box {
+
+    width: 58px !important;
+
+    height: 58px !important;
+
+    padding: 0 !important;
+
+    text-align: center;
+
+    font-size: 22px !important;
+
+    font-weight: 700;
+
+    border-radius: 12px !important;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.08
+        ) !important;
+
+    color: white !important;
+
+}
+
+
+/* =========================================================
+   OTP BOX FOCUS
+   ========================================================= */
+
+.owner-otp-box:focus {
+
+    border-color:
+        #7c83ff !important;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(
+            124,
+            131,
+            255,
+            0.20
+        ) !important;
+
+}
+
+
+/* =========================================================
+   VERIFIED MESSAGE
+   ========================================================= */
+
+.verified-message {
+
+    display: none;
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    background:
+        rgba(
+            34,
+            197,
+            94,
+            0.20
+        );
+
+    border:
+        1px solid
+        rgba(
+            34,
+            197,
+            94,
+            0.35
+        );
+
+    color:
+        #bbf7d0;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   COMMON MESSAGE
+   ========================================================= */
+
+.owner-message {
+
+    display: none;
+
+    width: 100%;
+
+    padding: 12px 15px;
+
+    margin-bottom: 15px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================================
+   SUCCESS MESSAGE
+   ========================================================= */
+
+.owner-message.success {
+
+    display: block;
+
+    background:
+        rgba(
+            34,
+            197,
+            94,
+            0.18
+        );
+
+    border:
+        1px solid
+        rgba(
+            34,
+            197,
+            94,
+            0.35
+        );
+
+    color:
+        #bbf7d0;
+
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.owner-message.error {
+
+    display: block;
+
+    background:
+        rgba(
+            239,
+            68,
+            68,
+            0.18
+        );
+
+    border:
+        1px solid
+        rgba(
+            239,
+            68,
+            68,
+            0.35
+        );
+
+    color:
+        #fecaca;
+
+}
+
+
+/* =========================================================
+   INFO MESSAGE
+   ========================================================= */
+
+.owner-message.info {
+
+    display: block;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.10
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.20
+        );
+
+    color: white;
+
+}
+
+
+/* =========================================================
+   BOTTOM LINK
+   ========================================================= */
+
+.bottom-link {
+
+    text-align: center;
+
+    margin-top: 25px;
+
+}
+
+
+.bottom-link a {
+
+    color:
+        #c7d2fe;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+}
+
+
+.bottom-link a:hover {
+
+    color: white;
+
+    text-decoration: underline;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .owner-forgot-page {
+
+        padding:
+            20px 12px;
+
+        align-items:
+            flex-start;
+
+    }
+
+
+    .owner-forgot-card {
+
+        margin-top: 15px;
+
+        padding:
+            25px 18px;
+
+        border-radius: 18px;
+
+    }
+
+
+    .owner-forgot-card h1 {
+
+        font-size: 28px;
+
+    }
+
+
+    .owner-forgot-card h2 {
+
+        font-size: 24px;
+
+    }
+
+
+    .owner-step-section {
+
+        padding:
+            18px 15px;
+
+    }
+
+
+    .owner-otp-container {
+
+        gap: 7px;
+
+    }
+
+
+    .owner-otp-box {
+
+        width: 43px !important;
+
+        height: 50px !important;
+
+        font-size: 19px !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .owner-otp-container {
+
+        gap: 5px;
+
+    }
+
+
+    .owner-otp-box {
+
+        width: 39px !important;
+
+        height: 47px !important;
+
+    }
+
+}
+
+/* =========================================================
+   OWNER DASHBOARD
+   ========================================================= */
+.owner-dashboard-page {
+    min-height: 100vh;
+    padding: 28px;
+    display: block;
+    background: linear-gradient(135deg, #172554, #1e3a8a, #2563eb);
+}
+.owner-dashboard {
+    width: min(1250px, 100%);
+    margin: 0 auto;
+}
+.owner-dashboard.compact-dashboard { max-width: 1050px; }
+.owner-dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+.owner-dashboard-header h1 { text-align: left; margin: 4px 0 6px; font-size: 34px; }
+.owner-dashboard-header p { color: rgba(255,255,255,.78); }
+.eyebrow { font-size: 12px; letter-spacing: .16em; font-weight: 800; color: #c7d2fe !important; }
+.owner-secondary-btn, .owner-order-item button, .owner-card table button {
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 10px;
+    padding: 10px 14px;
+    background: rgba(255,255,255,.1);
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+}
+.owner-stats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.owner-stats > div {
+    background: rgba(255,255,255,.09);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 16px;
+    padding: 18px;
+}
+.owner-stats span { display:block; color: rgba(255,255,255,.7); font-size: 13px; }
+.owner-stats strong { display:block; font-size: 28px; margin-top: 6px; }
+.owner-tabs {
+    display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px;
+}
+.owner-tabs button {
+    border: 1px solid rgba(255,255,255,.18);
+    background: rgba(255,255,255,.08);
+    color: white; border-radius: 10px; padding: 10px 14px; cursor:pointer; font-weight:700;
+}
+.owner-tabs button.active { background: rgba(124,131,255,.55); border-color:#a5b4fc; }
+.owner-tab-panel { display:none; }
+.owner-tab-panel.active { display:block; }
+.owner-panel-grid { display:grid; grid-template-columns: 1fr 1.5fr; gap:18px; }
+.owner-card {
+    background: rgba(255,255,255,.075);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 18px 45px rgba(0,0,0,.16);
+}
+.owner-card h2 { margin:0 0 15px; font-size:20px; }
+.panel-note { color: rgba(255,255,255,.68); margin-bottom:16px; font-size:14px; }
+.owner-order-item {
+    display:flex; justify-content:space-between; align-items:center; gap:16px;
+    padding:16px 0; border-bottom:1px solid rgba(255,255,255,.1);
+}
+.owner-order-item:last-child { border-bottom:0; }
+.owner-order-item h3 { margin-bottom:6px; }
+.owner-order-item p { color: rgba(255,255,255,.75); margin-top:5px; }
+.owner-order-item.active-order { padding-left:12px; border-left:4px solid #93c5fd; }
+.order-actions { display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end; }
+.compact-btn { width:auto; height:auto; margin:0; padding:10px 14px; }
+.status-badge {
+    display:inline-block; padding:4px 9px; border-radius:999px; font-size:12px; font-weight:800;
+}
+.status-waiting { background:rgba(245,158,11,.22); color:#fde68a; }
+.status-printing { background:rgba(59,130,246,.25); color:#bfdbfe; }
+.status-completed { background:rgba(34,197,94,.22); color:#bbf7d0; }
+.status-cancelled { background:rgba(239,68,68,.22); color:#fecaca; }
+.table-scroll { overflow-x:auto; }
+.owner-card table { width:100%; border-collapse:collapse; min-width:900px; }
+.owner-card th, .owner-card td { padding:12px 10px; border-bottom:1px solid rgba(255,255,255,.1); text-align:left; vertical-align:middle; }
+.owner-card th { color:#c7d2fe; font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+.detail-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+.detail-grid > div { background:rgba(255,255,255,.055); padding:12px; border-radius:10px; }
+.detail-grid strong, .detail-grid span { display:block; }
+.detail-grid strong { color:rgba(255,255,255,.62); font-size:12px; margin-bottom:4px; }
+.detail-instructions { margin-top:16px; color:rgba(255,255,255,.8); }
+.warning-note { color:#fde68a !important; }
+.policy-list { padding-left:20px; color:rgba(255,255,255,.8); }
+.policy-list li { padding:8px 0; border-bottom:1px solid rgba(255,255,255,.08); }
+
+@media (max-width: 800px) {
+    .owner-dashboard-page { padding:16px; }
+    .owner-dashboard-header { align-items:flex-start; }
+    .owner-stats { grid-template-columns:repeat(2,1fr); }
+    .owner-panel-grid { grid-template-columns:1fr; }
+    .owner-order-item { align-items:flex-start; flex-direction:column; }
+    .order-actions { justify-content:flex-start; }
+}
+@media (max-width: 480px) {
+    .owner-dashboard-header { flex-direction:column; }
+    .owner-dashboard-header h1 { font-size:28px; }
+    .owner-stats { grid-template-columns:1fr 1fr; }
+    .owner-tabs button { flex:1 1 45%; }
+    .detail-grid { grid-template-columns:1fr; }
+}
+
+/* ============================================================
+   POLISHED OWNER MESSAGES & NOTIFICATION BADGE
+============================================================ */
+.owner-dashboard .notification-tab-btn{position:relative;display:inline-flex;align-items:center;gap:8px}
+.owner-dashboard .message-composer-owner{display:grid;grid-template-columns:1fr;gap:10px;margin-top:24px;padding:22px;border-radius:18px;background:#f7f9fc;border:1px solid #e1e7f0}
+.owner-dashboard .message-composer-owner label{font-weight:800;color:#273142;margin-top:3px}
+.owner-dashboard .message-composer-owner input,.owner-dashboard .message-composer-owner textarea{width:100%;box-sizing:border-box;border:1px solid #d6dce7;border-radius:12px;background:#fff;padding:12px 14px;font:inherit;color:#1f2937;outline:none}
+.owner-dashboard .message-composer-owner input:focus,.owner-dashboard .message-composer-owner textarea:focus{border-color:#4f46e5;box-shadow:0 0 0 3px rgba(79,70,229,.12)}
+.owner-dashboard .message-composer-owner textarea{min-height:115px;resize:vertical;line-height:1.5}
+.owner-dashboard .message-composer-owner button{justify-self:start;margin-top:5px;padding:11px 20px;border:0;border-radius:11px;background:linear-gradient(135deg,#243b8f,#4f46e5);color:#fff;font-weight:800;box-shadow:0 6px 16px rgba(37,52,143,.18);cursor:pointer;transition:.2s}
+.owner-dashboard .message-composer-owner button:hover{transform:translateY(-1px)}
+.owner-dashboard .messages-list{display:grid;gap:14px;margin-top:18px}
+.owner-dashboard .message-item{position:relative;padding:18px;border:1px solid #e2e7ef;border-radius:15px;background:#fff;box-shadow:0 5px 18px rgba(15,23,42,.055);margin:0}
+.owner-dashboard .message-item.message-unread{border-color:#818cf8;background:#f8f8ff}
+.owner-dashboard .message-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-bottom:9px}
+.owner-dashboard .message-head strong{font-size:15px;color:#172033}
+.owner-dashboard .message-item p{margin:8px 0;color:#344054;line-height:1.6}
+.owner-dashboard .message-meta{display:block;margin-top:3px;color:#667085;font-size:12px}
+.owner-dashboard .message-token{display:inline-block;margin-top:5px;padding:4px 9px;border-radius:999px;background:#eef2ff;color:#3730a3;font-weight:800;font-size:11px}
+.owner-dashboard .message-new-label{display:inline-flex;padding:4px 8px;border-radius:999px;background:#ef4444;color:#fff;font-size:10px;font-weight:900;letter-spacing:.05em}
+.owner-dashboard .unread-badge{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:#ef4444;color:#fff;font-size:10px;font-weight:900}
+.owner-dashboard .empty-message{padding:22px;text-align:center;color:#667085;background:#f8fafc;border:1px dashed #d8dee9;border-radius:12px}
+@media(max-width:600px){.owner-dashboard .message-composer-owner{padding:16px}.owner-dashboard .message-head{flex-direction:column}}
+
+/* ===== Final owner communications / printer polish ===== */
+.owner-dashboard{width:min(1400px,94vw)!important;margin:0 auto!important;padding:30px 0 60px!important}
+.owner-dashboard-header{padding:25px 28px!important;border-radius:22px!important;background:rgba(255,255,255,.08);backdrop-filter:blur(12px);margin-bottom:18px}
+.owner-tabs{display:flex!important;gap:8px!important;flex-wrap:wrap!important;padding:10px!important;margin:18px 0!important;background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:18px!important}
+.owner-tabs button{position:relative;padding:11px 15px!important;border-radius:11px!important;border:1px solid transparent!important;font-weight:800!important}
+.owner-tabs button.active{background:#fff!important;color:#243b8f!important}
+.notification-tab-btn .unread-badge{margin-left:7px;vertical-align:middle}
+.owner-card{border-radius:20px!important;padding:24px!important}
+.owner-order-item{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:22px!important;padding:20px!important;margin:0 0 13px!important;border:1px solid rgba(255,255,255,.13)!important;border-radius:17px!important;background:rgba(255,255,255,.055)!important}
+.owner-order-item .order-actions{display:flex!important;gap:9px!important;flex-wrap:wrap!important;justify-content:flex-end!important}
+.owner-order-item .order-actions button{min-width:100px}
+.message-item{margin:0 0 14px!important;padding:18px 20px!important;border-radius:16px!important;border:1px solid rgba(255,255,255,.14)!important;background:rgba(255,255,255,.055)!important}
+.message-item.message-unread{border-left:5px solid #ef4444!important;background:rgba(239,68,68,.09)!important}
+.message-actions{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:flex-end}
+.message-reply-btn{min-width:135px!important}
+.message-composer-owner{display:grid!important;grid-template-columns:180px 1fr!important;gap:10px 14px!important;align-items:center!important;margin-top:22px!important;padding:22px!important;border-radius:18px!important;background:rgba(255,255,255,.055)!important;border:1px solid rgba(255,255,255,.12)!important}
+.message-composer-owner textarea{grid-column:1/-1!important;min-height:110px!important}
+.message-composer-owner button{grid-column:1/-1!important;justify-self:start!important;min-width:160px!important}
+.printer-settings-card{background:rgba(255,255,255,.06)!important}
+.printer-info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}
+.printer-info{padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:15px;background:rgba(255,255,255,.04)}
+.printer-info strong,.printer-info span{display:block}.printer-info span{margin-top:6px;opacity:.75;line-height:1.5}
+.settings-status-dot{padding:7px 11px;border-radius:999px;background:rgba(34,197,94,.16);color:#bbf7d0;font-size:12px;font-weight:850}
+@media(max-width:700px){.message-composer-owner{grid-template-columns:1fr}.printer-info-grid{grid-template-columns:1fr}.owner-order-item{align-items:flex-start;flex-direction:column}.owner-order-item .order-actions{justify-content:flex-start}}
+
+
+/* ===== Stable dashboard tabs, print preview and communications ===== */
+.owner-tab-panel{display:none!important}
+.owner-tab-panel.active{display:block!important}
+.owner-tabs button{cursor:pointer}
+.owner-tabs button:focus-visible{outline:3px solid rgba(147,197,253,.7);outline-offset:2px}
+.message-reply-btn{display:inline-flex!important;align-items:center;justify-content:center;padding:10px 16px!important;border:1px solid #c7d2fe!important;border-radius:10px!important;background:#eef2ff!important;color:#3730a3!important;font-weight:850!important;cursor:pointer!important;transition:.2s!important}
+.message-reply-btn:hover{background:#e0e7ff!important;transform:translateY(-1px)}
+.message-actions{margin-top:14px;padding-top:12px;border-top:1px solid #edf0f5;display:flex;justify-content:flex-end}
+.owner-print-modal{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(7,13,30,.78);backdrop-filter:blur(7px);opacity:0;visibility:hidden;transition:.2s}
+.owner-print-modal.open{opacity:1;visibility:visible}
+.owner-print-dialog{width:min(1100px,96vw);height:min(900px,94vh);background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 100px rgba(0,0,0,.35)}
+.owner-print-header{display:flex;justify-content:space-between;gap:20px;padding:18px 22px;border-bottom:1px solid #e5e7eb;color:#172033}
+.owner-print-header h2{margin:3px 0 4px}
+.owner-print-header p{margin:0;color:#667085;font-size:13px}
+.owner-print-close{width:38px;height:38px;border:0;border-radius:50%;background:#f1f4f8;color:#344054;font-size:25px;cursor:pointer}
+.owner-print-body{flex:1;min-height:0;background:#e5e7eb}
+.owner-print-body iframe{width:100%;height:100%;border:0;background:#fff}
+.owner-print-footer{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:15px 20px;border-top:1px solid #e5e7eb;color:#344054}
+.owner-print-settings{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:12px;font-weight:750}
+.owner-print-settings span{padding:7px 10px;border-radius:999px;background:#f0fdf4;color:#166534}
+.owner-print-settings small{display:block;width:100%;color:#667085;font-weight:500}
+.owner-print-actions{display:flex;gap:9px;flex-shrink:0}
+@media(max-width:700px){.owner-print-dialog{height:96vh}.owner-print-footer{flex-direction:column;align-items:stretch}.owner-print-actions{justify-content:flex-end}}
+
+.owner-tab-panel[hidden]{display:none!important}
+.owner-dashboard .message-reply-btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:10px 16px;border:0;border-radius:11px;background:linear-gradient(135deg,#243b8f,#4f46e5);color:#fff;font-weight:800;cursor:pointer;box-shadow:0 6px 16px rgba(37,52,143,.18);transition:transform .2s,filter .2s}.owner-dashboard .message-reply-btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+
+/* ===== V7 stable owner notification tab ===== */
+.owner-tabs button{cursor:pointer!important;user-select:none}
+.owner-tabs .notification-tab-btn{display:inline-flex!important;align-items:center!important;gap:6px!important}
+.owner-tab-panel{min-height:120px}
+.owner-panel-notifications{}
+.owner-dashboard .message-actions{margin-top:16px;padding-top:14px;display:flex;justify-content:flex-end;border-top:1px solid rgba(148,163,184,.18)}
+.owner-dashboard .message-reply-btn{min-width:150px!important;padding:11px 18px!important;border-radius:12px!important;background:linear-gradient(135deg,#243b8f,#6366f1)!important;color:#fff!important;border:0!important;box-shadow:0 8px 18px rgba(37,52,143,.2)!important}
+.owner-dashboard .message-reply-btn::before{content:"↩ ";font-weight:900}
+.owner-dashboard .message-reply-btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+
+
+/* =========================================================
+   OWNER DASHBOARD TAB PERSISTENCE / VISIBILITY
+   ========================================================= */
+.owner-tabs {
+    position: relative;
+    z-index: 20;
+}
+.owner-tabs button {
+    position: relative;
+    z-index: 21;
+}
+.owner-tab-panel {
+    display: none !important;
+    visibility: hidden;
+    opacity: 0;
+}
+.owner-tab-panel.active {
+    display: block !important;
+    visibility: visible;
+    opacity: 1;
+}
+.owner-tab-panel[hidden] {
+    display: none !important;
+}
+.notification-tab-btn {
+    position: relative;
+}

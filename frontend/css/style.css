@@ -1,0 +1,566 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Inter', Arial, sans-serif;
+    background: radial-gradient(circle at top left, #6a77ff 0%, #0f1f73 40%, #0d1023 100%);
+    color: #f4f5fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-container,
+.container {
+    width: min(420px, 95%);
+    margin: 20px auto;
+
+}
+
+
+
+.auth-card,
+.container {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 24px;
+    box-shadow: 0 40px 120px rgba(0,0,0,0.25);
+    padding: 32px;
+    backdrop-filter: blur(18px);
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.login-container {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 24px;
+    box-shadow: 0 40px 120px rgba(0,0,0,0.25);
+    padding: 32px;
+    backdrop-filter: blur(18px);
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    width:400px;
+    padding: 20px;
+}
+.auth-heading,
+h1 {
+    margin: 0 0 24px;
+    font-size: clamp(1.8rem, 2.4vw, 2.4rem);
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    text-align: center;
+   
+}
+#shw{
+    margin-left: 140px;
+}
+.input-group {
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.85);
+}
+
+input,
+select,
+textarea {
+    width: 80%;
+    padding: 14px 16px;
+    margin: 10px 0px 0px 5px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.18);
+    background: rgba(255,255,255,0.08);
+    color: #f4f5fb;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #9bb8ff;
+    box-shadow: 0 0 0 4px rgba(107, 119, 255, 0.16);
+}
+
+.std-reg-btn {
+
+    width: 100%;
+
+    height: 45px;
+
+    margin-top: 22px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #777cff,
+            #5065ff
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        0.2s ease;
+
+}
+
+.std-reg-btn:hover {
+
+    transform:
+        translateY(-1px);
+
+    box-shadow:
+        0 7px 20px
+        rgba(102, 96, 215, 0.3);
+
+}
+.std-log {
+
+    width: 80%;
+
+    height: 45px;
+
+    margin: 22px 0px 0px 10px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #777cff,
+            #5065ff
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        0.2s ease;
+
+}
+
+.std-log:hover {
+
+    transform:
+        translateY(-1px);
+
+    box-shadow:
+        0 7px 20px
+        rgba(102, 96, 215, 0.3);
+
+}
+.button-primary {
+    width: 100%;
+    padding: 14px 16px;
+    background: linear-gradient(135deg, #7a83ff, #4f68ff);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.button-primary:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+}
+
+.button-primary:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.status-box {
+    padding: 14px 18px;
+    border-radius: 16px;
+    margin-bottom: 18px;
+    text-align: center;
+    background: rgba(60, 182, 161, 0.12);
+    color: #b6ffe0;
+    border: 1px solid rgba(60, 182, 161, 0.25);
+}
+
+.status-box.success {
+    background: rgba(86, 211, 145, 0.16);
+    color: #e9ffef;
+}
+
+.status-box.error {
+    background: rgba(255, 113, 113, 0.14);
+    color: #ffe8e8;
+    border-color: rgba(255, 113, 113, 0.3);
+}
+
+.toast-message {
+    width: 100%;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.toast-message.success {
+    background: rgba(55, 175, 107, 0.95);
+}
+
+.toast-message.error {
+    background: rgba(218, 73, 73, 0.95);
+}
+
+.section-note {
+    margin-top: 18px;
+    margin-bottom: 16px;
+    color: rgba(255,255,255,0.78);
+    font-size: 0.95rem;
+}
+
+.step-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+.section-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(13, 17, 35, 0.95);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 0.95rem;
+    padding: 24px;
+    text-align: center;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+.section-overlay.hidden {
+    display: block!important;
+    pointer-events: block!important;
+}
+
+#otpSection,
+#passwordSection {
+    position: relative;
+}
+
+.help-text,
+.mini-text,
+.bottom-link {
+    color: rgba(255,255,255,0.72);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.mini-text {
+    margin-top: 16px;
+}
+
+.mini-text a,
+.bottom-link a {
+    color: #9bb8ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.mini-text a:hover,
+.bottom-link a:hover {
+    text-decoration: underline;
+}
+
+p {
+    margin: 0;
+    
+}
+
+.otp-inputs {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    opacity: 1;
+    visibility: visible;
+}
+
+.otp-input {
+    width: 54px;
+    height: 58px;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 0;
+    display: block;
+    visibility: visible;
+    opacity: 1;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+a{
+    color: white;
+}
+#std-reg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.login-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.current-student-order {
+    background: rgba(124,131,255,.16);
+    border: 1px solid rgba(165,180,252,.35);
+    border-radius: 12px;
+    padding: 14px 12px;
+}
+.status-badge {
+    display:inline-block;
+    padding:4px 9px;
+    border-radius:999px;
+    font-size:12px;
+    font-weight:800;
+}
+.status-waiting { background:rgba(245,158,11,.22); color:#fde68a; }
+.status-printing { background:rgba(59,130,246,.25); color:#bfdbfe; }
+.status-completed { background:rgba(34,197,94,.22); color:#bbf7d0; }
+.status-cancelled { background:rgba(239,68,68,.22); color:#fecaca; }
+
+/* Smart Xerox student dashboard + messaging */
+.student-dashboard{max-width:1200px;margin:30px auto;padding:20px}
+.student-dashboard-header{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:25px}
+.student-dashboard-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:20px}
+.student-card{background:#fff;border-radius:16px;padding:20px;margin-bottom:20px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.student-card>span,.student-card small{display:block;color:#666}.student-card>strong{display:block;font-size:28px;margin:8px 0}
+.student-card table{width:100%;border-collapse:collapse}.student-card th,.student-card td{padding:12px;border-bottom:1px solid #eee;text-align:left}
+.message-item{padding:14px;border:1px solid #e5e7eb;border-radius:12px;margin:10px 0;background:#fafafa}
+.message-meta{margin-left:10px;color:#777;font-size:12px}.message-item p{margin:8px 0}
+.message-composer{display:grid;gap:8px;margin-top:18px}.message-composer textarea{min-height:90px;resize:vertical;padding:10px}
+.order-success-card{padding:22px;margin-top:16px;border-radius:16px;background:#ecfdf5;border:1px solid #86efac}.success-token{font-size:32px;font-weight:800;margin:12px 0}
+@media(max-width:800px){.student-dashboard-grid{grid-template-columns:repeat(2,1fr)}.student-dashboard-header{flex-direction:column;align-items:flex-start}}
+@media(max-width:520px){.student-dashboard-grid{grid-template-columns:1fr}.student-dashboard{padding:10px}}
+
+/* Student-facing polish */
+.my-dashboard-link{
+    display:inline-flex;align-items:center;justify-content:center;
+    margin:0 0 18px;padding:11px 20px;border-radius:999px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+    color:#fff;text-decoration:none;font-weight:800;letter-spacing:.02em;
+    box-shadow:0 8px 25px rgba(0,0,0,.16);transition:.2s ease;
+}
+.my-dashboard-link:hover{transform:translateY(-2px);background:rgba(255,255,255,.2);box-shadow:0 12px 30px rgba(0,0,0,.22)}
+button,.button-secondary{
+    border:0;border-radius:12px;padding:12px 18px;font-weight:800;cursor:pointer;
+    transition:transform .2s ease,box-shadow .2s ease,filter .2s ease;
+}
+button:hover,.button-secondary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+button:disabled{opacity:.65;cursor:wait;transform:none}
+.order-success-card{color:#16302a!important;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.order-success-card h2{color:#14532d!important;margin:0 0 8px}
+.order-success-card p,.order-success-card .success-note{color:#36534a!important}
+.success-icon{width:54px;height:54px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;background:#22c55e;color:white;font-size:30px;font-weight:900}
+.success-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.button-secondary{background:#e8eefc;color:#24345f!important;text-decoration:none}
+.student-dashboard{font-family:Inter,Arial,sans-serif;color:#172033}
+.student-dashboard h1,.student-dashboard h2,.student-dashboard h3{color:#172033;text-align:left}
+.student-dashboard p,.student-dashboard li,.student-dashboard th,.student-dashboard td,.student-dashboard label{color:#344054}
+.student-dashboard-header p{color:#eef2ff}
+.student-card{color:#172033}
+.student-card>span,.student-card small{color:#667085!important}
+.student-card>strong{color:#172033}
+.student-card th{color:#475467!important}
+.student-card td{color:#344054!important}
+.student-card input,.student-card textarea{color:#172033;background:#f8fafc;border-color:#d0d5dd}
+.student-card input::placeholder,.student-card textarea::placeholder{color:#98a2b3}
+.student-dashboard .message-item{color:#344054}
+.student-dashboard .message-item p{color:#344054}
+@media(max-width:600px){.login-container{width:min(400px,88vw)}.success-actions button{width:100%}}
+
+.upload-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.container .button-primary{width:100%;margin:0}
+.container .button-secondary{width:100%;margin:0}
+@media(max-width:560px){.upload-actions{grid-template-columns:1fr}}
+
+/* ============================================================
+   POLISHED STUDENT NAVIGATION, MESSAGES & ORDER CONFIRMATION
+============================================================ */
+.upload-dashboard-nav{display:flex;justify-content:center;margin:8px auto 26px}
+.upload-dashboard-link{display:inline-flex!important;align-items:center;gap:10px;padding:13px 20px!important;border-radius:14px!important;text-decoration:none!important;background:linear-gradient(135deg,#243b8f,#4f46e5);color:#fff!important;box-shadow:0 8px 22px rgba(37,52,143,.22);font-weight:800;transition:transform .2s,box-shadow .2s}
+.upload-dashboard-link:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(37,52,143,.28)}
+.upload-dashboard-link span:first-child{font-size:20px}.upload-dashboard-link small{font-size:11px;opacity:.82;font-weight:600;margin-left:2px}
+.login-page>.my-dashboard-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px!important;border-radius:14px!important;background:linear-gradient(135deg,#243b8f,#4f46e5);color:#fff!important;text-decoration:none!important;font-weight:800;box-shadow:0 8px 22px rgba(37,52,143,.22);transition:.2s}
+.login-page>.my-dashboard-link:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(37,52,143,.3)}
+.student-dashboard{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.student-dashboard .student-card{border:1px solid #e4e9f2;border-radius:18px;background:#fff;box-shadow:0 8px 28px rgba(31,41,55,.07);padding:24px;margin-bottom:20px}
+.student-dashboard .student-card h2{font-size:21px;margin:0 0 18px;font-weight:800}
+.student-dashboard .message-composer{background:#f7f9fc;border:1px solid #e4e9f2;border-radius:16px;padding:20px;margin-top:20px}
+.student-dashboard .message-composer label{font-weight:800;margin-bottom:2px}
+.student-dashboard .message-composer textarea{width:100%;box-sizing:border-box;border:1px solid #d7deea;border-radius:12px;background:#fff;min-height:110px;padding:13px 14px;font:inherit;outline:none;transition:border .2s,box-shadow .2s}
+.student-dashboard .message-composer textarea:focus{border-color:#4f46e5;box-shadow:0 0 0 3px rgba(79,70,229,.12)}
+.student-dashboard .message-composer button,.student-dashboard button{border:0;border-radius:11px;padding:11px 18px;font-weight:800;cursor:pointer;background:linear-gradient(135deg,#243b8f,#4f46e5);color:#fff;box-shadow:0 6px 16px rgba(37,52,143,.18);transition:.2s}
+.student-dashboard .message-composer button{justify-self:start;margin-top:4px}
+.student-dashboard .message-composer button:hover,.student-dashboard button:hover{transform:translateY(-1px)}
+.messages-list{display:grid;gap:14px}
+.message-item{position:relative!important;padding:18px!important;border:1px solid #e3e8f0!important;border-radius:15px!important;background:#fff!important;box-shadow:0 5px 16px rgba(31,41,55,.05)!important;margin:0!important}
+.message-item.message-unread{border-color:#818cf8!important;background:#f8f8ff!important;box-shadow:0 6px 20px rgba(79,70,229,.1)!important}
+.message-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:8px}
+.message-head strong{font-size:15px}.message-meta{display:block!important;margin:3px 0 0!important;font-size:12px!important;color:#667085!important}
+.message-item p{line-height:1.6!important;margin:8px 0!important;color:#344054!important}
+.message-token{display:inline-block;padding:4px 9px;border-radius:999px;background:#eef2ff;color:#3730a3;font-weight:800}
+.message-new-label{display:inline-flex;align-items:center;padding:4px 8px;border-radius:999px;background:#ef4444;color:#fff;font-size:10px;font-weight:900;letter-spacing:.05em}
+.section-title-with-badge{display:flex!important;align-items:center;gap:10px}
+.unread-badge{display:inline-flex;align-items:center;justify-content:center;min-width:21px;height:21px;padding:0 6px;border-radius:999px;background:#ef4444;color:#fff;font-size:11px;font-weight:900;box-sizing:border-box}
+.empty-message{padding:22px!important;text-align:center;color:#667085!important;background:#f8fafc;border-radius:12px;border:1px dashed #d8dee9}
+.order-success-card{position:fixed;z-index:9999;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(560px,calc(100vw - 32px));box-sizing:border-box;padding:34px;border-radius:24px;background:#fff;box-shadow:0 28px 90px rgba(15,23,42,.28);text-align:center;border:1px solid #e4e9f2;animation:successIn .28s ease-out}
+.order-success-card::before{content:"";position:fixed;z-index:-1;inset:-100vh -100vw;background:rgba(15,23,42,.48)}
+.success-icon{width:62px;height:62px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:#dcfce7;color:#15803d;font-size:34px;font-weight:900}
+.order-success-card h2{margin:0 0 8px;font-size:26px;color:#172033}.order-success-card p{color:#667085;line-height:1.55}
+.success-token{display:inline-block;margin:14px 0 10px;padding:12px 24px;border-radius:14px;background:#eef2ff;color:#3730a3;font-size:28px;font-weight:900}
+.status-badge{display:inline-block;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:900;letter-spacing:.04em}
+.status-waiting{background:#fef3c7;color:#92400e}
+.success-note{font-size:14px}.success-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}.success-actions button{min-width:145px}
+@keyframes successIn{from{opacity:0;transform:translate(-50%,-47%)}to{opacity:1;transform:translate(-50%,-50%)}}
+
+/* ===== Final student dashboard polish ===== */
+.student-dashboard{width:min(1180px,94vw);margin:0 auto;padding:34px 0 60px;color:#172033!important}
+.student-dashboard-header{padding:26px 30px;border-radius:24px;background:rgba(255,255,255,.96);box-shadow:0 18px 45px rgba(0,0,0,.12);color:#172033;align-items:flex-start}
+.student-dashboard-header h1{font-size:clamp(28px,4vw,42px);font-weight:900;letter-spacing:-.03em;margin:5px 0 8px}
+.student-dashboard-header .eyebrow{color:#4f46e5!important;font-weight:900;letter-spacing:.14em}
+.student-dashboard-header>div:last-child{display:flex;gap:10px;flex-wrap:wrap}
+.student-dashboard button{background:linear-gradient(135deg,#4338ca,#6366f1);color:#fff!important;border-radius:13px;padding:12px 18px;border:0;font-weight:850;box-shadow:0 8px 18px rgba(67,56,202,.2)}
+.student-dashboard button:hover{filter:brightness(1.05)}
+.student-dashboard-grid{gap:18px}
+.student-card{border:1px solid #e6eaf2!important;border-radius:20px!important;padding:24px!important;box-shadow:0 10px 28px rgba(15,23,42,.07)!important}
+.student-card h2{font-size:22px!important;margin-bottom:18px!important}
+.student-card table{min-width:720px}
+.student-card th{font-weight:850;padding:14px 12px;background:#f8fafc}
+.student-card td{padding:14px 12px;vertical-align:middle}
+.table-scroll{overflow:auto;border:1px solid #edf0f5;border-radius:14px}
+.student-danger-btn{background:linear-gradient(135deg,#dc2626,#ef4444)!important;padding:9px 13px!important;font-size:13px}
+.section-heading-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.section-heading-row h2{margin:0!important}
+.message-read-btn{background:#eef2ff!important;color:#3730a3!important;box-shadow:none!important;border:1px solid #c7d2fe!important}
+.message-item{position:relative;margin:0 0 14px!important;padding:18px 20px!important;border:1px solid #e4e7ec!important;border-radius:16px!important;background:#fff!important;box-shadow:0 5px 15px rgba(15,23,42,.05)}
+.message-item.message-unread{border-left:5px solid #ef4444!important;background:#fff8f8!important}
+.message-head{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.message-meta{margin:0!important;color:#667085!important}
+.message-token{display:inline-block;margin-top:8px;padding:5px 9px;border-radius:999px;background:#eef2ff;color:#3730a3;font-weight:750}
+.message-new-label{display:inline-block;margin-left:8px;padding:4px 8px;border-radius:999px;background:#ef4444;color:#fff;font-size:10px;font-weight:900}
+.unread-badge{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 7px;border-radius:999px;background:#ef4444!important;color:#fff!important;font-size:12px;font-weight:900;box-shadow:0 4px 10px rgba(239,68,68,.25)}
+.message-composer{padding:18px!important;margin-top:20px!important;border:1px solid #e6eaf2;border-radius:16px;background:#f8fafc}
+.message-composer label{font-size:13px;font-weight:850;color:#344054!important}
+.message-composer textarea,.message-composer input{border:1px solid #d0d5dd!important;border-radius:12px!important;padding:12px!important;background:#fff!important;color:#172033!important;min-height:100px}
+.message-composer button{justify-self:start;min-width:145px}
+.empty-message{padding:22px;text-align:center;color:#667085!important;background:#f8fafc;border-radius:14px}
+
+
+/* ===== Persistent student order confirmation ===== */
+.student-confirm-modal{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(9,15,35,.72);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+.student-confirm-modal.open{display:flex!important;opacity:1!important;visibility:visible!important}
+.student-confirm-card{position:relative;width:min(520px,94vw);padding:34px;border-radius:24px;background:#fff;color:#172033;box-shadow:0 30px 90px rgba(0,0,0,.28);text-align:center;transform:translateY(12px) scale(.98);transition:transform .25s ease}
+.student-confirm-modal.open .student-confirm-card{transform:none}
+.student-confirm-close{position:absolute;right:16px;top:14px;width:38px;height:38px;border:0;border-radius:50%;background:#f1f4f8;color:#344054;font-size:25px;cursor:pointer}
+.student-confirm-check{width:62px;height:62px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:#dcfce7;color:#15803d;font-size:34px;font-weight:900}
+.student-confirm-eyebrow{margin:0 0 5px;color:#4f46e5;font-size:11px;font-weight:900;letter-spacing:.14em}
+.student-confirm-card h2{margin:0 0 8px;font-size:27px}
+.student-confirm-subtitle{margin:0 auto 20px;color:#667085;line-height:1.55}
+.student-confirm-token{display:inline-block;padding:12px 24px;border-radius:15px;background:#eef2ff;color:#312e81;font-size:30px;font-weight:900;letter-spacing:.02em}
+.student-confirm-status{display:inline-block;margin:12px 0 18px;padding:7px 14px;border-radius:999px;background:#fff4cc;color:#9a6700;font-size:12px;font-weight:900}
+.student-confirm-info{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left;margin:5px 0 16px}
+.student-confirm-info div{padding:12px 14px;border:1px solid #e6eaf0;border-radius:13px;background:#f8fafc}
+.student-confirm-info span{display:block;color:#667085;font-size:11px;margin-bottom:4px}
+.student-confirm-info strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.student-confirm-note{padding:12px 14px;border-radius:12px;background:#f5f7fb;color:#475467;font-size:13px;line-height:1.5}
+.student-confirm-actions{display:flex;gap:10px;justify-content:center;margin-top:20px}
+.student-confirm-actions button,.student-confirm-continue{min-height:44px;border:0;border-radius:12px;padding:11px 18px;font-weight:800;cursor:pointer}
+.student-confirm-continue{margin-top:10px;background:transparent;color:#667085}
+.student-confirm-continue:hover{text-decoration:underline}
+@media(max-width:520px){.student-confirm-card{padding:28px 18px}.student-confirm-info{grid-template-columns:1fr}.student-confirm-actions{flex-direction:column}}
+
+/* V5 dashboard messaging polish */
+.student-dashboard .message-composer {
+  display:grid; gap:10px; margin-top:22px; padding:22px;
+  border:1px solid rgba(99,102,241,.16); border-radius:18px;
+  background:rgba(255,255,255,.72); box-shadow:0 8px 24px rgba(15,23,42,.08);
+}
+.student-dashboard .message-composer label { font-weight:800; color:#26324a; }
+.student-dashboard .message-composer textarea {
+  width:100%; min-height:120px; box-sizing:border-box; resize:vertical;
+  background:#fff; color:#1f2937; border:1px solid #d7deea;
+}
+.student-dashboard .message-composer button,
+.student-reply-btn {
+  justify-self:start; width:auto; padding:11px 20px; border:0; border-radius:12px;
+  background:linear-gradient(135deg,#4f46e5,#7c3aed); color:#fff; font-weight:800;
+  cursor:pointer; box-shadow:0 7px 18px rgba(79,70,229,.2);
+}
+.student-dashboard .message-composer button:hover,
+.student-reply-btn:hover { transform:translateY(-1px); filter:brightness(1.04); }
+
+/* V6 conversation history: sent and received messages are always visible */
+.student-dashboard .messages-list{display:grid;gap:14px}
+.student-dashboard .message-item{margin:0!important;padding:18px 20px!important;border-radius:16px!important;border:1px solid #dfe5ee!important;background:#fff!important;box-shadow:0 6px 18px rgba(15,23,42,.06)}
+.student-dashboard .message-from-student{border-left:5px solid #6366f1!important;background:#f8f7ff!important}
+.student-dashboard .message-from-owner{border-left:5px solid #10b981!important}
+.student-dashboard .message-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:8px}
+.student-dashboard .message-head strong{color:#172033;font-size:15px}
+.student-dashboard .message-meta{display:block;color:#667085;font-size:12px;margin-top:3px}
+.student-dashboard .message-item p{color:#344054!important;line-height:1.65!important;margin:9px 0!important;white-space:pre-wrap}
+.student-dashboard .message-actions{display:flex;justify-content:flex-end;margin-top:13px;padding-top:12px;border-top:1px solid #edf0f5}
+.student-dashboard .message-reply-btn{min-width:135px}
+
+/* ===== Student collection reminder ===== */
+.student-uncollected-card{position:relative;overflow:hidden}
+.student-uncollected-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,#f59e0b,#ef4444)}
+.student-section-eyebrow{margin:0 0 5px!important;color:#d97706!important;font-size:11px!important;font-weight:900!important;letter-spacing:.14em!important}
+.collection-count-badge{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;padding:0 9px;border-radius:999px;background:#fff4cc;color:#9a6700;font-weight:900}
+.collection-policy-notice{margin:4px 0 18px;padding:16px 18px;border:1px solid #fde68a;border-radius:15px;background:linear-gradient(135deg,#fffbeb,#fff7ed);color:#7c4a03}
+.collection-policy-notice strong{display:block;font-size:14px}.collection-policy-notice p{margin:5px 0 0;font-size:13px;line-height:1.55;color:#8a5a13}
+.student-uncollected-list{display:grid;gap:12px}
+.student-uncollected-item{display:grid;grid-template-columns:auto 1fr auto;gap:15px;align-items:center;padding:16px;border:1px solid #f1e2b5;border-radius:16px;background:#fffdf5;box-shadow:0 5px 16px rgba(146,94,5,.06)}
+.collection-token{min-width:64px;text-align:center;padding:10px 12px;border-radius:12px;background:#eef2ff;color:#3730a3;font-size:18px;font-weight:900}
+.collection-order-info{display:grid;gap:4px}.collection-order-info strong{color:#172033}.collection-order-info span{font-size:12px;color:#667085}.collection-order-info b{color:#b45309}
+.collection-reminder-text{padding:9px 11px;border-radius:10px;background:#fff1f2;color:#9f1239;font-size:12px;font-weight:800;line-height:1.4}
+@media(max-width:700px){.student-uncollected-item{grid-template-columns:auto 1fr}.collection-reminder-text{grid-column:1/-1}}

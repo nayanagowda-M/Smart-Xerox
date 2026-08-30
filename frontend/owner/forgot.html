@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Owner Forgot Password - Smart Xerox</title>
+
+    <link rel="stylesheet" href="../css/owner.css">
+</head>
+
+<body>
+
+    <div class="owner-forgot-page">
+
+        <div class="owner-forgot-card">
+
+            <!-- LOGO -->
+            <div class="owner-logo">
+                🔐
+            </div>
+
+            <!-- TITLE -->
+            <h1>Smart Xerox</h1>
+
+            <h2>Forgot Password</h2>
+
+            <p class="auth-subtitle">
+                Reset your Owner account password
+            </p>
+
+
+            <!-- =================================================
+                 COMMON MESSAGE
+            ================================================== -->
+
+            <div id="ownerMessage" class="owner-message"></div>
+
+
+            <!-- =================================================
+                 STEP 1
+            ================================================== -->
+
+            <div class="owner-step-section" id="ownerForgotStep1">
+
+                <div class="step-title">
+                    Step 1: Verify Owner Account
+                </div>
+
+
+                <!-- OWNER ID -->
+
+                <div class="owner-input-group">
+
+                    <label for="forgotOwnerId">
+                        Owner ID
+                    </label>
+
+                    <input
+                        type="text"
+                        id="forgotOwnerId"
+                        placeholder="Enter your Owner ID"
+                        autocomplete="username"
+                    >
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="owner-input-group">
+
+                    <label for="forgotOwnerEmail">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="forgotOwnerEmail"
+                        placeholder="Enter your registered email"
+                        autocomplete="email"
+                    >
+
+                </div>
+
+
+                <!-- SEND OTP -->
+
+                <button
+                    type="button"
+                    id="sendOwnerOtpBtn"
+                    class="owner-primary-btn"
+                    
+                >
+                    Send OTP
+                </button>
+
+                
+                <p class="step-note">
+                    Click above to send a 6-digit OTP to your registered email address.
+                </p>
+
+            </div>
+
+
+            <!-- =================================================
+                 STEP 2
+            ================================================== -->
+
+            <div
+                class="owner-step-section"
+                id="ownerOtpSection"
+                style="display:none;"
+            >
+
+                <div class="step-title">
+                    Step 2: Verify OTP
+                </div>
+
+
+                <p class="step-description">
+                    Enter the 6-digit OTP sent to your registered email.
+                </p>
+
+
+                <div class="owner-input-group">
+
+                    <label>
+                        Enter OTP
+                    </label>
+
+
+                   <!-- SIX OTP BOXES -->
+
+                    <div class="owner-otp-container" id="ownerOtp">
+
+                        <input
+                            type="text"
+                            class="owner-otp-box"
+                            maxlength="1"
+                            inputmode="numeric"
+                            autocomplete="one-time-code"
+                        >
+
+                        <input
+                            type="text"
+                            class="owner-otp-box"
+                            maxlength="1"
+                            inputmode="numeric"
+                        >
+
+                        <input
+                            type="text"
+                            class="owner-otp-box"
+                            maxlength="1"
+                            inputmode="numeric"
+                        >
+
+                        <input
+                            type="text"
+                            class="owner-otp-box"
+                            maxlength="1"
+                            inputmode="numeric"
+                        >
+
+                        <input
+                            type="text"
+                            class="owner-otp-box"
+                            maxlength="1"
+                            inputmode="numeric"
+                        >
+
+                        <input
+                            type="text"
+                            class="owner-otp-box"
+                            maxlength="1"
+                            inputmode="numeric"
+                        >
+
+                    </div> 
+
+                </div>
+
+
+                <!-- VERIFY OTP -->
+
+                <button
+                    type="button"
+                    id="verifyOwnerOtpBtn"
+                    class="owner-primary-btn"
+                >
+                    Verify OTP
+                </button>
+
+
+                <p class="step-note">
+                    Enter the OTP above and click
+                    <strong>Verify OTP</strong> to continue.
+                </p>
+
+            </div>
+
+
+            <!-- =================================================
+                 STEP 3
+            ================================================== -->
+
+            <div
+                class="owner-step-section"
+                id="ownerPasswordSection"
+                style="display:none;"
+            >
+
+                <div class="step-title">
+                    Step 3: Set New Password
+                </div>
+
+
+                <!-- OTP VERIFIED STATUS -->
+
+                <div
+                    id="ownerVerifiedMessage"
+                    class="verified-message"
+                >
+                    ✓ OTP Verified Successfully!
+                </div>
+
+
+                <!-- NEW PASSWORD -->
+
+                <div class="owner-input-group">
+
+                    <label for="newOwnerPassword">
+                        New Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="newOwnerPassword"
+                        placeholder="Enter new password"
+                        autocomplete="new-password"
+                    >
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="owner-input-group">
+
+                    <label for="confirmNewOwnerPassword">
+                        Confirm New Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmNewOwnerPassword"
+                        placeholder="Confirm new password"
+                        autocomplete="new-password"
+                    >
+
+                </div>
+
+
+                <!-- RESET PASSWORD -->
+
+                <button
+                    type="button"
+                    id="resetOwnerPasswordBtn"
+                    class="owner-primary-btn"
+                >
+                    Reset Password
+                </button>
+
+            </div>
+
+
+            <!-- BACK TO LOGIN -->
+
+            <p class="bottom-link">
+
+                <a href="login.html">
+                    ← Back to Owner Login
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/owner.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Upload Document</title>
+<link rel="stylesheet" href="../css/style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+</head>
+
+<body>
+
+<h1>Upload PDF</h1>
+
+<div class="container">
+<div class="upload-dashboard-nav"><a class="my-dashboard-link upload-dashboard-link" href="dashboard.html"><span>✦</span><span>My Dashboard</span><small>Track your Xerox orders</small></a></div>
+
+<label>Upload PDF</label>
+<input type="file" id="pdfFile" accept="application/pdf">
+
+<p>Total Pages: <span id="totalPages">0</span></p>
+
+<label>Page Range</label>
+<input type="number" id="fromPage" placeholder="From page">
+<input type="number" id="toPage" placeholder="To page">
+
+<label>Number of Copies</label>
+<input type="number" id="copies" value="1" min="1">
+
+<label>Print Type</label>
+<select id="printType" onchange="toggleMixed()">
+<option value="bw">Black & White</option>
+<option value="color">Color</option>
+<option value="mixed">Mixed</option>
+</select>
+
+<div id="mixedSection" style="display:none">
+
+<label>Enter Color Page Numbers (example: 2,5,8)</label>
+<input type="text" id="colorPages">
+
+</div>
+
+<label>Extra Instructions</label>
+<textarea id="instructions" placeholder="Example: binding"></textarea>
+
+<br><br>
+
+<button type="button" class="button-primary" onclick="calculateCost()">Calculate Cost</button>
+
+<h2 id="costDisplay"></h2>
+
+<!-- ERROR MESSAGE -->
+<p id="errorMsg" style="color:red"></p>
+<div id="orderSuccess" style="display:none"></div>
+
+<!-- ORDER SUMMARY -->
+<div id="summary"></div>
+
+<br>
+
+<div class="upload-actions">
+<button type="button" class="button-secondary" onclick="showSummary()">Show Order Summary</button>
+<button type="button" class="button-primary" onclick="addToQueue()">Confirm Order</button>
+</div>
+
+</div>
+
+<script src="../js/queueStore.js"></script>
+<script src="../js/app.js"></script>
+
+</body>
+</html>

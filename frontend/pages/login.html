@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login - Smart Xerox</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+<div class="login-page">
+
+<h2 style="font-size: 40px;">Student Login</h2>
+
+<div class="login-container">
+
+    <label >USN</label>
+    <input type="text" id="usn" placeholder="Enter your USN">
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter your password">
+<p id="loginError" style="color:red;"></p>
+    
+<p>
+        <a href="forgot.html">Forgot Password?</a>
+    </p>
+
+
+
+    <button onclick="loginUser()" class="std-log">Login</button>
+
+    
+
+    <p>
+        Don't have an account? 
+        <a href="register.html">Register</a>
+    </p>
+
+</div>
+</div>
+
+
+<script src="../js/app.js"></script>
+
+</body>
+</html>

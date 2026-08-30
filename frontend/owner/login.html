@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Owner Login - Smart Xerox</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/owner.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="owner-page">
+
+        <div class="owner-auth-card">
+
+            <div class="owner-logo">
+                🏢
+            </div>
+
+            <h1>Smart Xerox</h1>
+
+            <h2>Owner Login</h2>
+
+            <p class="auth-subtitle">
+                Login to manage your Xerox shop
+            </p>
+
+
+            <!-- MESSAGE -->
+
+            <div
+                id="ownerMessage"
+                class="owner-message"
+            ></div>
+
+
+            <!-- OWNER ID -->
+
+            <div class="owner-input-group">
+
+                <label for="ownerId">
+                    Owner ID
+                </label>
+
+                <input
+                    type="text"
+                    id="ownerId"
+                    placeholder="Enter Owner ID"
+                    autocomplete="username"
+                >
+
+            </div>
+
+
+            <!-- PASSWORD -->
+
+            <div class="owner-input-group">
+
+                <label for="ownerPassword">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="ownerPassword"
+                    placeholder="Enter password"
+                    autocomplete="current-password"
+                >
+
+            </div>
+
+
+            <!-- FORGOT PASSWORD -->
+
+            <div class="forgot-password-container">
+
+                <a href="forgot.html" style="color: #838cd8;">
+                    Forgot Password?
+                </a>
+
+            </div>
+
+
+            <!-- LOGIN BUTTON -->
+
+            <button
+                type="button"
+                id="ownerLoginBtn"
+                class="owner-primary-btn"
+                onclick="ownerLogin()"
+               
+                >
+            
+                Login
+            </button>
+
+
+            <!-- REGISTER -->
+
+            <p class="auth-bottom-text">
+
+                Don't have an Owner account?
+
+                <a href="register.html" style="color: #838cd8;">
+                    Create Account
+                </a>
+
+            </p>
+
+
+            <!-- STUDENT LOGIN -->
+
+            <p class="bottom-link">
+
+                <a href="../index.html">
+                    ← Back to Student Login
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="../js/owner.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Owner Queue - Smart Xerox</title>
+<link rel="stylesheet" href="../css/owner.css">
+</head>
+<body class="owner-dashboard-page">
+<main class="owner-dashboard compact-dashboard">
+<header class="owner-dashboard-header">
+<div><p class="eyebrow">SMART XEROX</p><h1>Printing Queue</h1><p>Process today's orders in token order.</p></div>
+<button type="button" class="owner-secondary-btn" onclick="window.location.href='dashboard.html'">Dashboard</button>
+</header>
+<section class="owner-card">
+<h2>Currently Printing</h2><div id="printingOrder"><p>No order is currently printing.</p></div>
+</section>
+<section class="owner-card">
+<h2>Next Order</h2><div id="nextOrder"><p>No waiting order.</p></div>
+</section>
+<section class="owner-card">
+<h2>Waiting Queue</h2><div id="queueList"><p>No orders in today's queue.</p></div>
+</section>
+</main>
+<script src="../js/queueStore.js"></script>
+<script src="../js/owner.js"></script>
+</body>
+</html>
